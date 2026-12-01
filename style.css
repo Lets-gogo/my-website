@@ -626,3 +626,39 @@ footer {
   }
 
 }
+
+
+/* =====================================
+   보상 달성 게이지 색상 개선
+===================================== */
+
+/* 기본 게이지 배경 */
+.goal-track {
+  background: #ffffff25;
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* 기본 진행 게이지 */
+.goal-track > div {
+  background: linear-gradient(
+    90deg,
+    #e7b64d,
+    #fff0ae
+  );
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+/* 100% 달성 시 더욱 선명한 금색 */
+.goal-track > div[style*="width: 100%"] {
+  background: linear-gradient(
+    90deg,
+    #e5a928,
+    #ffe680,
+    #fff5c2
+  );
+  box-shadow: 0 0 10px #ffd75a90;
+}
