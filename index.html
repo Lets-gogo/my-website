@@ -32,22 +32,74 @@
         <h1>최애 동료<br>월드컵</h1>
         <p>당신의 마음속 최고의 동료는 누구인가요?</p>
 
-        <div class="participant-card">
-          <span class="participant-label">🏆 누적 참여자</span>
-          <strong id="participantCount">1,258</strong>
-          <span class="participant-unit">명</span>
+        
+<div class="participant-card">
 
-          <div class="goal-info">
-            <div class="goal-track">
-              <div id="goalProgress"></div>
-            </div>
-            <div class="goal-text">
-              <span>현재 참여 현황</span>
-              <strong id="goalText">1,258 / 2,000명</strong>
-            </div>
-          </div>
-          <p class="demo-notice">※ 시연용 표시 수치이며 실제 참여 데이터가 아닙니다.</p>
-        </div>
+  <span class="participant-label">
+    🏆 누적 월드컵 참여자
+  </span>
+
+  <div class="participant-number">
+    <strong id="participantCount">1,258</strong>
+    <span>명</span>
+  </div>
+
+  <p class="demo-notice">
+    ※ 시연용 표시 수치이며 실제 참여 데이터가 아닙니다.
+  </p>
+
+  <div class="reward-section">
+
+    <h3>🎁 전체 보상 달성 현황</h3>
+
+    <div class="reward-item">
+      <div class="reward-heading">
+        <strong>500명 달성</strong>
+        <span id="rewardPercent500">100%</span>
+      </div>
+      <div class="goal-track">
+        <div id="rewardBar500"></div>
+      </div>
+    </div>
+
+    <div class="reward-item">
+      <div class="reward-heading">
+        <strong>1,000명 달성</strong>
+        <span id="rewardPercent1000">100%</span>
+      </div>
+      <div class="goal-track">
+        <div id="rewardBar1000"></div>
+      </div>
+    </div>
+
+    <div class="reward-item">
+      <div class="reward-heading">
+        <strong>2,000명 달성</strong>
+        <span id="rewardPercent2000">62.9%</span>
+      </div>
+      <div class="goal-track">
+        <div id="rewardBar2000"></div>
+      </div>
+    </div>
+
+    <div class="reward-item">
+      <div class="reward-heading">
+        <strong>3,000명 달성</strong>
+        <span id="rewardPercent3000">41.9%</span>
+      </div>
+      <div class="goal-track">
+        <div id="rewardBar3000"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <p id="rewardMessage">
+    🎉 다음 목표까지 742명 남았습니다!
+  </p>
+
+</div>
+
 
         <div class="event-info">
           <strong>16강 토너먼트</strong>
