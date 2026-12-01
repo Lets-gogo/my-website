@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#24213b">
+  <meta name="description" content="레츠고! 레전드! 최애 동료 월드컵">
   <title>레츠고! 레전드! 최애 동료 월드컵</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,60 +16,116 @@
       <span class="event-label">COMMUNITY EVENT</span>
     </header>
 
+    <!-- 메인 화면 -->
     <section id="home" class="screen">
       <div class="hero">
+
+        <div class="game-banner">
+          <div class="banner-decoration">✨ ⚔️ ✨</div>
+          <p class="banner-small">LET'S GO! LEGEND!</p>
+          <div class="banner-art">🐉 🦄 🐿️</div>
+          <p class="banner-title">나만의 최애 동료를 찾아라!</p>
+          <span class="banner-sub">LEGEND COMPANION WORLD CUP</span>
+        </div>
+
         <p class="eyebrow">LEGEND CHARACTER WORLD CUP</p>
         <h1>최애 동료<br>월드컵</h1>
         <p>당신의 마음속 최고의 동료는 누구인가요?</p>
-        <div class="trophy">🏆</div>
+
+        <div class="participant-card">
+          <span class="participant-label">🏆 누적 참여자</span>
+          <strong id="participantCount">1,258</strong>
+          <span class="participant-unit">명</span>
+
+          <div class="goal-info">
+            <div class="goal-track">
+              <div id="goalProgress"></div>
+            </div>
+            <div class="goal-text">
+              <span>현재 참여 현황</span>
+              <strong id="goalText">1,258 / 2,000명</strong>
+            </div>
+          </div>
+          <p class="demo-notice">※ 시연용 표시 수치이며 실제 참여 데이터가 아닙니다.</p>
+        </div>
+
         <div class="event-info">
           <strong>16강 토너먼트</strong>
           <span>총 15번의 선택으로 나만의 우승자를!</span>
         </div>
-        <button id="startBtn" class="primary-btn">월드컵 시작하기</button>
+
+        <button id="startBtn" class="primary-btn">
+          월드컵 시작하기
+        </button>
+
         <p id="previousEntry" class="notice"></p>
       </div>
     </section>
 
+    <!-- 월드컵 진행 -->
     <section id="game" class="screen hidden">
       <div class="round-info">
         <span id="roundName">16강</span>
         <span id="matchNumber">1 / 8</span>
       </div>
+
       <div class="progress">
         <div id="progressBar"></div>
       </div>
+
       <h2 class="question">나의 최애 동료는?</h2>
+
       <div class="versus">
         <button class="character" id="leftChoice">
           <img id="leftImage" src="" alt="">
           <span id="leftName"></span>
           <small>SELECT</small>
         </button>
+
         <div class="vs">VS</div>
+
         <button class="character" id="rightChoice">
           <img id="rightImage" src="" alt="">
           <span id="rightName"></span>
           <small>SELECT</small>
         </button>
       </div>
+
       <p class="help">마음에 드는 동료를 선택해 주세요!</p>
     </section>
 
+    <!-- 최종 결과 -->
     <section id="result" class="screen hidden">
       <p class="eyebrow">WORLD CUP CHAMPION</p>
       <h1>최종 우승!</h1>
+
       <div class="winner-card">
         <div class="crown">👑</div>
         <img id="winnerImage" src="" alt="">
         <h2 id="winnerName"></h2>
         <p>당신이 선택한 최고의 동료!</p>
       </div>
-      <button id="restartBtn" class="primary-btn">다시 보기</button>
-      <p class="notice">이 결과는 현재 브라우저에 저장됩니다.</p>
+
+      <div class="ranking-card">
+        <h2>🏆 최종 월드컵 순위</h2>
+        <p class="ranking-description">
+          당신의 선택으로 완성된 동료 순위입니다.
+        </p>
+        <div id="rankingList"></div>
+      </div>
+
+      <button id="restartBtn" class="primary-btn">
+        ↻ 다시하기
+      </button>
+
+      <p class="notice">
+        다시하기를 누르면 메인 화면으로 이동합니다.
+      </p>
     </section>
 
-    <footer>© LET'S GO! LEGEND! COMMUNITY EVENT</footer>
+    <footer>
+      © LET'S GO! LEGEND! COMMUNITY EVENT
+    </footer>
   </main>
 
   <script src="script.js"></script>
