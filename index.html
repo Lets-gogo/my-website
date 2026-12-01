@@ -9,8 +9,10 @@
   <title>레츠고! 레전드! 최애 동료 월드컵</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <main class="app">
+
     <header class="header">
       <span class="brand">LET'S GO! LEGEND!</span>
       <span class="event-label">COMMUNITY EVENT</span>
@@ -18,6 +20,7 @@
 
     <!-- 메인 화면 -->
     <section id="home" class="screen">
+
       <div class="hero">
 
         <div class="game-banner">
@@ -29,77 +32,82 @@
         </div>
 
         <p class="eyebrow">LEGEND CHARACTER WORLD CUP</p>
+
         <h1>최애 동료<br>월드컵</h1>
+
         <p>당신의 마음속 최고의 동료는 누구인가요?</p>
 
-        
-<div class="participant-card">
+        <!-- 누적 참여자 및 보상 현황 -->
+        <div class="participant-card">
 
-  <span class="participant-label">
-    🏆 누적 월드컵 참여자
-  </span>
+          <span class="participant-label">
+            🏆 누적 월드컵 참여자
+          </span>
 
-  <div class="participant-number">
-    <strong id="participantCount">1,258</strong>
-    <span>명</span>
-  </div>
+          <div class="participant-number">
+            <strong id="participantCount">1,258</strong>
+            <span>명</span>
+          </div>
 
-  <p class="demo-notice">
-    ※ 시연용 표시 수치이며 실제 참여 데이터가 아닙니다.
-  </p>
+          <p class="demo-notice">
+            ※ 시연용 표시 수치이며 실제 참여 데이터가 아닙니다.
+          </p>
 
-  <div class="reward-section">
+          <div class="reward-section">
 
-    <h3>🎁 전체 보상 달성 현황</h3>
+            <h3>🎁 전체 보상 달성 현황</h3>
 
-    <div class="reward-item">
-      <div class="reward-heading">
-        <strong>500명 달성</strong>
-        <span id="rewardPercent500">100%</span>
-      </div>
-      <div class="goal-track">
-        <div id="rewardBar500"></div>
-      </div>
-    </div>
+            <div class="reward-item">
+              <div class="reward-heading">
+                <strong>500명 달성</strong>
+                <span id="rewardPercent500">100%</span>
+              </div>
+              <div class="goal-track">
+                <div id="rewardBar500"></div>
+              </div>
+              <p class="reward-status" id="rewardStatus500">달성 완료!</p>
+            </div>
 
-    <div class="reward-item">
-      <div class="reward-heading">
-        <strong>1,000명 달성</strong>
-        <span id="rewardPercent1000">100%</span>
-      </div>
-      <div class="goal-track">
-        <div id="rewardBar1000"></div>
-      </div>
-    </div>
+            <div class="reward-item">
+              <div class="reward-heading">
+                <strong>1,000명 달성</strong>
+                <span id="rewardPercent1000">100%</span>
+              </div>
+              <div class="goal-track">
+                <div id="rewardBar1000"></div>
+              </div>
+              <p class="reward-status" id="rewardStatus1000">달성 완료!</p>
+            </div>
 
-    <div class="reward-item">
-      <div class="reward-heading">
-        <strong>2,000명 달성</strong>
-        <span id="rewardPercent2000">62.9%</span>
-      </div>
-      <div class="goal-track">
-        <div id="rewardBar2000"></div>
-      </div>
-    </div>
+            <div class="reward-item">
+              <div class="reward-heading">
+                <strong>2,000명 달성</strong>
+                <span id="rewardPercent2000">62.9%</span>
+              </div>
+              <div class="goal-track">
+                <div id="rewardBar2000"></div>
+              </div>
+              <p class="reward-status" id="rewardStatus2000">742명 남았습니다.</p>
+            </div>
 
-    <div class="reward-item">
-      <div class="reward-heading">
-        <strong>3,000명 달성</strong>
-        <span id="rewardPercent3000">41.9%</span>
-      </div>
-      <div class="goal-track">
-        <div id="rewardBar3000"></div>
-      </div>
-    </div>
+            <div class="reward-item">
+              <div class="reward-heading">
+                <strong>3,000명 달성</strong>
+                <span id="rewardPercent3000">41.9%</span>
+              </div>
+              <div class="goal-track">
+                <div id="rewardBar3000"></div>
+              </div>
+              <p class="reward-status" id="rewardStatus3000">1,742명 남았습니다.</p>
+            </div>
 
-  </div>
+          </div>
 
-  <p id="rewardMessage">
-    🎉 다음 목표까지 742명 남았습니다!
-  </p>
+          <p id="rewardMessage">
+            🎁 다음 목표까지 742명 남았습니다!
+          </p>
 
-</div>
-
+        </div>
 
         <div class="event-info">
           <strong>16강 토너먼트</strong>
@@ -111,11 +119,13 @@
         </button>
 
         <p id="previousEntry" class="notice"></p>
+
       </div>
     </section>
 
-    <!-- 월드컵 진행 -->
+    <!-- 월드컵 진행 화면 -->
     <section id="game" class="screen hidden">
+
       <div class="round-info">
         <span id="roundName">16강</span>
         <span id="matchNumber">1 / 8</span>
@@ -128,6 +138,7 @@
       <h2 class="question">나의 최애 동료는?</h2>
 
       <div class="versus">
+
         <button class="character" id="leftChoice">
           <img id="leftImage" src="" alt="">
           <span id="leftName"></span>
@@ -141,29 +152,45 @@
           <span id="rightName"></span>
           <small>SELECT</small>
         </button>
+
       </div>
 
-      <p class="help">마음에 드는 동료를 선택해 주세요!</p>
+      <p class="help">
+        마음에 드는 동료를 선택해 주세요!
+      </p>
+
     </section>
 
-    <!-- 최종 결과 -->
+    <!-- 최종 결과 화면 -->
     <section id="result" class="screen hidden">
+
       <p class="eyebrow">WORLD CUP CHAMPION</p>
+
       <h1>최종 우승!</h1>
 
       <div class="winner-card">
+
         <div class="crown">👑</div>
-        <img id="winnerImage" src="" alt="">
+
+        <img id="winnerImage" src="" alt="우승 동료">
+
         <h2 id="winnerName"></h2>
+
         <p>당신이 선택한 최고의 동료!</p>
+
       </div>
 
+      <!-- 최종 순위표 -->
       <div class="ranking-card">
+
         <h2>🏆 최종 월드컵 순위</h2>
+
         <p class="ranking-description">
-          당신의 선택으로 완성된 동료 순위입니다.
+          16명의 동료 중 당신이 선택한 최종 순위입니다.
         </p>
+
         <div id="rankingList"></div>
+
       </div>
 
       <button id="restartBtn" class="primary-btn">
@@ -171,15 +198,18 @@
       </button>
 
       <p class="notice">
-        다시하기를 누르면 메인 화면으로 이동합니다.
+        다시하기를 누르면 메인 화면으로 돌아갑니다.
       </p>
+
     </section>
 
     <footer>
       © LET'S GO! LEGEND! COMMUNITY EVENT
     </footer>
+
   </main>
 
   <script src="script.js"></script>
+
 </body>
 </html>
